@@ -22,8 +22,12 @@ from .centrallog import CentralLog
 class JKGBatch:
 
     def decimal_serializer(self,obj):
+        """
+        Used to cast objects of Python's Decimal type into floats for JSON
+        serialization.
+
+        """
         if isinstance(obj, Decimal):
-            #return str(obj)
             return float(obj)
 
         raise TypeError("Type not serializable")

@@ -4,7 +4,7 @@ Jkgencompare class that compares the edges in a JKGEN edge file with
 relationships in a JKG neo4j instance.
 
 The source of new nodes and rels objects is a set of files in
-JKG Edde/Node (JkGEN) format.
+JKG Edge/Node (JKGEN) format.
 
 """
 

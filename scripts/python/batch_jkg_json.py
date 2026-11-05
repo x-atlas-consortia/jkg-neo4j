@@ -12,9 +12,8 @@ A single batch file will contain up to a number of nodes specified in
 configuration--e.g., 1 million
 
 """
-import sys
+
 import os
-import contextlib
 
 # Common configuration file
 from classes.configfile import ConfigFile
