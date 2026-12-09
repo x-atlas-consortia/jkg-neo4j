@@ -135,6 +135,13 @@ then
   docker_image_name="jkg-neo4j-local"
 else
   docker_image_name="hubmap/jkg-neo4j:$docker_tag"
+  #if there is a container running and/or an existing image, stop and remove so docker will get the latest version
+  CONTAINERS=$(docker ps -aq --filter "ancestor=$docker_image_name")
+  if [ -n "$CONTAINERS" ]; then
+    docker stop $CONTAINERS
+    docker rm -f $CONTAINERS
+  fi
+  docker rmi -f "$IMG_NAME" 2>/dev/null || true
 fi
 
 # neo4j password
