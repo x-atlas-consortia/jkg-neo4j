@@ -38,7 +38,7 @@ JKG distributions have been deployed successfully on Mac and Linux machines, inc
 Windows deployments of JKG have not been tested and are not supported.
 
 ### Memory
-The host machine should have at least 32 GB of memory. Without sufficient
+The host machine should have at least 16 GB of memory. The recommended amount of memory is 32 GB RAM. Without sufficient
 working memory, the enviroment will resort to swapping and may even fail with Out of Memory Errors (OOMEs).
 
 ### Disk space
@@ -66,7 +66,7 @@ After installing Docker Desktop, configure Docker resources as follows:
 * In the Resources page, select **Advanced**.
 * Use the slider controls to configure resources as follows:
   * **CPU Limit** - maximum allowed
-  * **Memory Limit** - 8 GB less than the maximum, which corresponds to the host machine's memory. For example, if the host machine has 32 GB of RAM, set the Docker Desktop Memory Limit to 24 GB. Based on experience with deployments, the minimum Memory Limit is 16 GB.
+  * **Memory Limit** - equal to the available memory. (Docker will work with the machine OS to reserve memory for required functions.)
   * **Swap** - at least 1 GB
   * **Disk Usage Limit** - at least 240 GB if the host machine has a 1 TB hard drive
 
