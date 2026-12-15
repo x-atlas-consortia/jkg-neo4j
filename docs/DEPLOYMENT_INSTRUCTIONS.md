@@ -14,7 +14,7 @@ A JKG distribution does not require an installation of neo4j Server on the host 
 A distribution of JKG is intended to be deployed on a local machine with minimal effort.
 
 # Background information
-For a deeper understanding of the components of a JKG distribution, consult the [Background](background) page.
+For a deeper understanding of the components of a JKG distribution, consult the [Background](background/index.md) page.
 
 ---
 # Installation Instructions
