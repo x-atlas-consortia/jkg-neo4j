@@ -63,6 +63,7 @@ After installing Docker Desktop, configure Docker resources as follows:
 <img src="images/settings.png" alt="settings">
 * From the left menu of the Settings page, select **Resources**.
 <img src="images/resources.png" alt="resources">
+
 * In the Resources page, select **Advanced**.
 * Use the slider controls to configure resources as follows:
 
