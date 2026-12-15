@@ -65,6 +65,7 @@ After installing Docker Desktop, configure Docker resources as follows:
 <img src="images/resources.png" alt="resources">
 * In the Resources page, select **Advanced**.
 * Use the slider controls to configure resources as follows:
+* 
   * **CPU Limit** - maximum allowed
   * **Memory Limit** - equal to the available memory. (Docker will work with the machine OS to reserve memory for required functions.)
   * **Swap** - at least 1 GB
