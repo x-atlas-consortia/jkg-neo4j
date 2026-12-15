@@ -1,7 +1,7 @@
 # JSON Knowledge Graph (JKG) 
 
 # Deploying a Dockerized Distribution of JKG
----
+
 
 A _JKG distribution_ is a _containerized_ application based in [Docker](background/index.md/#docker-applications). 
 
